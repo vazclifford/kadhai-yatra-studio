@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kadhai Yatra Studio</title>
+<meta name="description" content="A private tool that uploads the Kadhai Yatra and Foxplainer channels' own videos to YouTube.">
+<style>
+:root {
+  --bg: #fbfaf7; --text: #1d1b18; --muted: #5f5a52; --line: #e4e0d8; --accent: #b4322b; --card: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #161513; --text: #ece9e3; --muted: #a8a299; --line: #2e2b27; --accent: #f06b62; --card: #1e1c1a; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px 20px;
+  max-width: 720px; margin: 0 auto; padding: 20px 20px 0; }
+header a.home { font-weight: 700; color: var(--text); text-decoration: none; }
+nav { display: flex; gap: 16px; font-size: 15px; }
+a { color: var(--accent); }
+h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
+h2 { font-size: 21px; margin: 36px 0 8px; }
+.lede { font-size: 19px; color: var(--muted); margin: 0 0 28px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px 20px; margin: 20px 0; }
+.updated { color: var(--muted); font-size: 14px; }
+ul { padding-left: 22px; }
+li { margin: 4px 0; }
+footer { max-width: 720px; margin: 0 auto; padding: 24px 20px 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+footer a { margin-right: 14px; }
+</style>
+</head>
+<body>
+<header>
+  <a class="home" href="index.html">Kadhai Yatra Studio</a>
+  <nav><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav>
+</header>
+<main>
+  <h1>Kadhai Yatra Studio</h1>
+  <p class="lede">A private production tool for two Tamil YouTube channels: <b>Kadhai Yatra</b> (audio stories) and
+    <b>Foxplainer</b> (explainer videos).</p>
+
+  <p>Kadhai Yatra Studio turns the channel owner's scripts into finished videos and Shorts. When a video is ready, the
+    studio uploads it to the owner's own YouTube channel using <b>YouTube API Services</b>. It sends the video's title,
+    description, tags, thumbnail and captions. Every video is uploaded as <b>private</b>, and the owner watches it and
+    publishes it by hand.</p>
+
+  <div class="card">
+    <b>Who can use it</b><br>
+    Only the owner of the two channels. The studio runs on the owner's own computer. It is not offered, sold or available
+    to anyone else, and it has no sign-up.
+  </div>
+
+  <h2>What it does with YouTube</h2>
+  <ul>
+    <li>Signs in once per channel with the owner's Google account (Google OAuth).</li>
+    <li>Uploads the owner's own videos and Shorts to that channel, as private.</li>
+    <li>Sets each video's thumbnail and Tamil captions.</li>
+    <li>Changes a video to public when the owner presses Publish.</li>
+    <li>Reads back each uploaded video's privacy and processing state.</li>
+  </ul>
+  <p>It doesn't read, collect or store anything about viewers or other YouTube users.</p>
+
+  <h2>Policies</h2>
+  <ul>
+    <li><a href="privacy.html">Privacy Policy</a>: what the studio accesses and stores, and how to remove it.</li>
+    <li><a href="terms.html">Terms of Service</a>, which include the
+      <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</li>
+    <li><a href="https://policies.google.com/privacy">Google Privacy Policy</a></li>
+  </ul>
+
+  <h2>Contact</h2>
+  <p><a href="mailto:kadhaiyatra9@gmail.com">kadhaiyatra9@gmail.com</a></p>
+</main>
+<footer>
+  <a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a>
+  <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>
+  <br>Kadhai Yatra Studio uses YouTube API Services.
+</footer>
+</body>
+</html>
